@@ -1,0 +1,4 @@
+.env
+fresh_leads.csv
+__pycache__/
+*.pyc
