@@ -21,6 +21,16 @@ A lightweight, code-first buying-signal pipeline built to replace static lead li
 - **Language:** Python 3
 - **Search / Signal API:** [Serper.dev](https://serper.dev)
 - **Libraries:** `requests`, `python-dotenv`, `re`, `csv`, `urllib.parse`
+Install dependencies-
+pip install -r requirements.txt
+
+Create a .env file in the root folder and add your Serper API key:
+SERPER_API_KEY=your_serper_api_key_here
+
+Run the pipeline:
+python find_leads.py
+
+Output is saved locally to fresh_leads.csv with columns: signal_type, company_name, title, url, snippet.
 
 ## How to Run Locally
 1. Clone the repository:
