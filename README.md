@@ -35,5 +35,5 @@ Output is saved locally to fresh_leads.csv with columns: signal_type, company_na
 ## How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/gtm-buying-signal-engine.git](https://github.com/YOUR_USERNAME/gtm-buying-signal-engine.git)
+   git clone [https://github.com/samridhmakhija/gtm-buying-signal-engine.git](https://github.com/samridhmakhija/gtm-buying-signal-engine.git)
    cd gtm-buying-signal-engine
